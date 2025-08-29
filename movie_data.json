@@ -1,0 +1,73 @@
+[
+    {
+        "availableSeats": [
+            "A1",
+            "A2",
+            "A3",
+            "B1",
+            "B2"
+        ],
+        "city": "Hyderabad",
+        "id": 1,
+        "movieName": "Oppenheimer",
+        "rating": 8.100000381469727,
+        "timing": "2025-07-21 18:30"
+    },
+    {
+        "availableSeats": [
+            "A1",
+            "A2",
+            "A3",
+            "B1",
+            "B2",
+            "C1"
+        ],
+        "city": "Mumbai",
+        "id": 2,
+        "movieName": "Deadpool & Wolverine",
+        "rating": 7.800000190734863,
+        "timing": "2025-07-21 20:00"
+    },
+    {
+        "availableSeats": [
+            "A1",
+            "A2",
+            "A3",
+            "B1"
+        ],
+        "city": "Bangalore",
+        "id": 3,
+        "movieName": "Kalki 2898 AD",
+        "rating": 8.0,
+        "timing": "2025-07-21 17:00"
+    },
+    {
+        "availableSeats": [
+            "A1",
+            "A2",
+            "A3",
+            "B1"
+        ],
+        "city": "Delhi",
+        "id": 4,
+        "movieName": "Inside Out 2",
+        "rating": 7.5,
+        "timing": "2025-07-21 19:00"
+    },
+    {
+        "availableSeats": [
+            "A1",
+            "A2",
+            "A3",
+            "B1",
+            "B2",
+            "C1",
+            "C2"
+        ],
+        "city": "Hyderabad",
+        "id": 5,
+        "movieName": "Mission Impossible: Dead Reckoning",
+        "rating": 7.0,
+        "timing": "2025-07-21 21:00"
+    }
+]
